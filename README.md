@@ -1,6 +1,6 @@
 # Hi, I'm Aryan Patel
 
-I'm a Student in Temple Univsetiy majoring in Electrical and Computer Engineering
+I'm a Student in Temple University majoring in Electrical and Computer Engineering
 
 ## About me
 - Currently preparing for coursework in circuits, engineering analysis, and computation
@@ -13,14 +13,14 @@ Bachelor of Science in Electrical and Computer Engineering
 
 ## Skills
 - Engineering Problem Solving
-- Pytho
+- Python
 - Circuit Analysis
 - Technical Communication
 
 ## Current Focus
-- Learning about new software and hardware skill
-- Building a professional engineering portfolio
-- Developing electrical and computer engineering fundamentals
+- Learning about New Software and Hardware skill
+- Building a Professional Engineering Portfolio
+- Developing Electrical and Computer Engineering Fundamentals
 
 ## Contact
 Email: aryanpatel3024@gmail.com
